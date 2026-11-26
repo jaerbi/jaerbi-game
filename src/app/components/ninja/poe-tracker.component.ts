@@ -45,7 +45,7 @@ export class PoeTrackerComponent implements OnInit, OnDestroy {
     loading = signal<boolean>(true);
     fossilsData = signal<FossilItem[]>([]);
     isInfoOpen = signal<boolean>(false);
-    isDonateOpen = signal<boolean>(false);
+    isDonateOpen = signal<boolean>(true);
 
     readonly onDestroy$ = new Subject<void>();
     private readonly CACHE_DURATION = 30 * 60 * 1000; // 30 хвилин
